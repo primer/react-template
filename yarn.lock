@@ -785,10 +785,10 @@
   resolved "https://registry.npmjs.org/@github/mini-throttle/-/mini-throttle-2.1.1.tgz"
   integrity sha512-KtOPaB+FiKJ6jcKm9UKyaM5fPURHGf+xcp+b4Mzoi81hOc6M1sIGpMZMAVbNzfa2lW5+RPGKq888Px0j76OZ/A==
 
-"@github/relative-time-element@^5.0.0":
-  version "5.0.0"
-  resolved "https://registry.yarnpkg.com/@github/relative-time-element/-/relative-time-element-5.0.0.tgz#86d2f8027987eff2eb12fa640eddb294f81e5319"
-  integrity sha512-L/2r0DNR/rMbmHWcsdmhtOiy2gESoGOhItNFD4zJ3nZfHl79Dx3N18Vfx/pYr2lruMOdk1cJZb4wEumm+Dxm1w==
+"@github/relative-time-element@^5.5.0":
+  version "5.5.0"
+  resolved "https://registry.yarnpkg.com/@github/relative-time-element/-/relative-time-element-5.5.0.tgz#8fd365b40ee47aeebb35d112d9306404b6a4bff9"
+  integrity sha512-26CRhNinOPFb9D3/VJ3qk5J4K6i/f/pa42ijphWsC5Wa6iC3EKQWP4O83f11znzn1LcDMtKOiEcJ8D/LqP78Xg==
 
 "@humanfs/core@^0.19.2":
   version "0.19.2"
@@ -923,13 +923,13 @@
   resolved "https://registry.yarnpkg.com/@primer/primitives/-/primitives-11.10.0.tgz#affc83ae02229e05dbc599d9903643f3b08dc3bd"
   integrity sha512-ihZxIst4Izry284StKFjpbYvX6R/IBFTLu+qiuAmR93PsKF2hdjoabhSYwKI8iCxOUx94jVP55bI3NoY7STjYQ==
 
-"@primer/react@^38.47.0":
-  version "38.47.0"
-  resolved "https://registry.yarnpkg.com/@primer/react/-/react-38.47.0.tgz#b6e9dac9988d8915a2d1fe53c0e439b823951c76"
-  integrity sha512-UsEjfKaCReJOUgXiR3Wq+hlqSXP8CQR2q0Hp0TP3Inw9hK9HOucnwx9s57XCteFemFY53MHb8GgC7KCK+j++6A==
+"@primer/react@^38.50.0":
+  version "38.50.0"
+  resolved "https://registry.yarnpkg.com/@primer/react/-/react-38.50.0.tgz#efa44e4e9e902e0326b7b52aa669792043a03c90"
+  integrity sha512-KYcEFXFt8HGJOjh4cSnHMXxbO0G+4cD89iMWKHTcAQOU3v1xL88TRNOH6lyLudQCtBkAoMdI9nzFv8ymCda63A==
   dependencies:
     "@github/mini-throttle" "^2.1.1"
-    "@github/relative-time-element" "^5.0.0"
+    "@github/relative-time-element" "^5.5.0"
     "@lit-labs/react" "1.2.1"
     "@oddbird/popover-polyfill" "^0.7.3"
     "@primer/behaviors" "^1.10.3"
