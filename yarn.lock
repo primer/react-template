@@ -918,10 +918,10 @@
   resolved "https://registry.yarnpkg.com/@primer/octicons-react/-/octicons-react-19.42.0.tgz#3f016e7be6a125e3887eb914e8f111eee62d306f"
   integrity sha512-KLGHFBK28ubfEhRf1+B4OzfLDO3ItXwqYsPAdrfOPPzN3uD2Jp7rYdE5rLkdCHCzkyjh14eH5vL0pHq8dyJmsA==
 
-"@primer/primitives@10.x || 11.x", "@primer/primitives@^11.10.0":
-  version "11.10.0"
-  resolved "https://registry.yarnpkg.com/@primer/primitives/-/primitives-11.10.0.tgz#affc83ae02229e05dbc599d9903643f3b08dc3bd"
-  integrity sha512-ihZxIst4Izry284StKFjpbYvX6R/IBFTLu+qiuAmR93PsKF2hdjoabhSYwKI8iCxOUx94jVP55bI3NoY7STjYQ==
+"@primer/primitives@10.x || 11.x", "@primer/primitives@^11.10.1":
+  version "11.10.1"
+  resolved "https://registry.yarnpkg.com/@primer/primitives/-/primitives-11.10.1.tgz#6085c552f0ef14e74e968bece35fb5fd9180bc25"
+  integrity sha512-JY18zbxWucJx0xbUlVjYl1fER2jRadMhZPkbHada2fbNicnjdkEWtuoilIPbEYE7qFc+kqWpO8mGoYPyexVbvw==
 
 "@primer/react@^38.47.0":
   version "38.47.0"
